@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devotee's Darshan</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h1>Devotee's Darshan</h1>
+  <p>Temple & Pilgrimage Crowd Management System</p>
+</header>
+
+<section class="fade-in team-section">
+  <h2>Our Team</h2>
+  <div class="team-cards">
+    <div class="card">
+      <img src="kaustubh.jpg" alt="Kaustubh Arora" class="team-img">
+      <h3>Kaustubh Arora</h3>
+      <p>Leader</p>
+    </div>
+    <div class="card">
+      <img src="tanmay.jpg" alt="Tanmay" class="team-img">
+      <h3>Tanmay</h3>
+      <p>Member</p>
+    </div>
+    <div class="card">
+      <img src="aditi.jpg" alt="Aditi Sharma" class="team-img">
+      <h3>Aditi Sharma</h3>
+      <p>Member</p>
+    </div>
+    <div class="card">
+      <img src="navneet.jpg" alt="Navneet" class="team-img">
+      <h3>Navneet</h3>
+      <p>Member</p>
+    </div>
+    <div class="card">
+      <img src="yashasvi.jpg" alt="Yashasvi Baranwal" class="team-img">
+      <h3>Yashasvi Baranwal</h3>
+      <p>Member</p>
+    </div>
+    <div class="card">
+      <img src="naved.jpg" alt="Naved" class="team-img">
+      <h3>Naved</h3>
+      <p>Member</p>
+    </div>
+  </div>
+</section>
+
+<section class="fade-in">
+  <h2>AI Crowd Prediction</h2>
+  <p>System suggests less crowded slots for darshan.</p>
+  <div id="predictionResult">Checking...</div>
+</section>
+
+<section class="fade-in">
+  <h2>Live Crowd Counter</h2>
+  <p>Real-time devotees count inside temple (simulated).</p>
+  <div id="counterBox" class="counter">Loading...</div>
+</section>
+
+<section class="fade-in">
+  <h2>Nearby Facilities Map</h2>
+  <p>See Somnath temple location & nearby facilities.</p>
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.7031673352856!2d70.40195341443116!3d20.888001598518507!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395642622e1ed0d9%3A0xf5f873cbb83c030e!2sSomnath%20Temple!5e0!3m2!1sen!2sin!4v1695654012345!5m2!1sen!2sin"
+    allowfullscreen="" loading="lazy">
+  </iframe>
+</section>
+
+<section class="fade-in">
+  <h2>Emergency Help</h2>
+  <p>If you face an emergency, click below to contact staff council immediately.</p>
+  <button id="sosButton">📞 Call SOS</button>
+</section>
+
+<section class="fade-in">
+  <h2>AI Chatbox / Guidance</h2>
+  <p>Ask the system for suggestions on less crowded slots or safety tips:</p>
+  <input type="text" id="chatInput" placeholder="Type a question...">
+  <button id="askAIButton">Ask</button>
+  <div id="chatResponse">Awaiting your question...</div>
+</section>
+
+<section class="fade-in">
+  <h2>Book Your Time Slot</h2>
+  <p>Select a slot to book your offline darshan (simulated):</p>
+  <select id="slotSelect">
+    <option value="6AM-8AM">6AM-8AM</option>
+    <option value="9AM-11AM">9AM-11AM</option>
+    <option value="12PM-2PM">12PM-2PM</option>
+    <option value="3PM-5PM">3PM-5PM</option>
+    <option value="6PM-8PM">6PM-8PM</option>
+  </select>
+  <button id="bookSlotButton">Book Slot</button>
+</section>
+
+<footer>
+  <p>Team Name: Formula 1 | Leader: Kaustubh Arora | Members: Navneet, Aditi, Tanmay, Yashasvi, Naved</p>
+  <p>© 2025 Devotee's Darshan Prototype</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
